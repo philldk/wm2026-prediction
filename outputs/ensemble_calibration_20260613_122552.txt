@@ -1,0 +1,12 @@
+  Beste DC-Hyperparameter (Val): half_life=1460d, friendly_w=1.0, tier1=1.0  (Val-RPS=0.1774)
+  Bestes Blend (Val): w_DC=0.50, Temperatur=1.05  (Val-RPS=0.1746)
+
+=== Finaler Test (2024-01-01 .. 2027-01-01, 2,543 Spiele) ===
+                             RPS  LogLoss   Brier     Acc
+model                                                    
+ELO-Baseline              0.1678   0.8703  0.5126  0.6032
+Dixon-Coles               0.1641   0.8525  0.5005  0.6040
+Ensemble (w=0.50,T=1.05)  0.1631   0.8509  0.4997  0.6048
+
+  Ensemble verbessert RPS ggü. ELO-Baseline um +0.0047 (+2.8%)
+

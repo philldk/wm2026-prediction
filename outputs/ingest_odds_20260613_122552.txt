@@ -1,0 +1,2 @@
+=== Ingest: Buchmacher-Quoten (football-data.co.uk) ===
+  odds_matches.parquet: 18,009 Klubspiele mit Quoten (5 Ligen, 10 Saisons)

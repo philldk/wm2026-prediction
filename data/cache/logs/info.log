@@ -1,0 +1,1212 @@
+INFO 2026-06-09 14:03:12,268 [_config.py:<module>:92]
+No custom team name replacements found. You can configure these in C:\Temp\wm6\data\cache\config\teamname_replacements.json.
+
+INFO 2026-06-09 14:03:12,281 [_config.py:<module>:190]
+No custom league dict found. You can configure additional leagues in C:\Temp\wm6\data\cache\config\league_dict.json.
+
+INFO 2026-06-09 14:05:12,530 [_config.py:<module>:92]
+No custom team name replacements found. You can configure these in C:\Temp\wm6\data\cache\config\teamname_replacements.json.
+
+INFO 2026-06-09 14:05:12,542 [_config.py:<module>:190]
+No custom league dict found. You can configure additional leagues in C:\Temp\wm6\data\cache\config\league_dict.json.
+
+INFO 2026-06-09 14:05:12,557 [_common.py:__init__:250]
+Saving cached data to C:\Temp\wm6\data\cache\data\FBref
+
+INFO 2026-06-09 16:38:58,696 [_config.py:<module>:92]
+No custom team name replacements found. You can configure these in /Users/phillip/Downloads/wm6/data/cache/config/teamname_replacements.json.
+
+INFO 2026-06-09 16:38:58,701 [_config.py:<module>:190]
+No custom league dict found. You can configure additional leagues in /Users/phillip/Downloads/wm6/data/cache/config/league_dict.json.
+
+INFO 2026-06-09 16:38:58,703 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 16:39:10,259 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/9/history/Premier-League-Seasons. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 603, in _download_and_save
+    self._driver.get(url)
+    ~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/seleniumbase/core/browser_launcher.py", line 5872, in <lambda>
+    driver.get = lambda url: uc_special_open_if_cf(
+                             ~~~~~~~~~~~~~~~~~~~~~^
+        driver,
+        ^^^^^^^
+    ...<5 lines>...
+        device_pixel_ratio,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/seleniumbase/core/browser_launcher.py", line 514, in uc_special_open_if_cf
+    driver.execute_script('window.open("%s","_blank");' % url)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py", line 578, in execute_script
+    return self.execute(command, {"script": script, "args": converted_args})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/selenium/webdriver/remote/webdriver.py", line 468, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/selenium/webdriver/remote/errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+0   uc_driver                           0x00000001012cfe68 uc_driver + 6856296
+1   uc_driver                           0x00000001012c74da uc_driver + 6821082
+2   uc_driver                           0x0000000100cb4a85 uc_driver + 453253
+3   uc_driver                           0x0000000100c87d78 uc_driver + 269688
+4   uc_driver                           0x0000000100d36d78 uc_driver + 986488
+5   uc_driver                           0x0000000100d51155 uc_driver + 1093973
+6   uc_driver                           0x0000000100cfbef1 uc_driver + 745201
+7   uc_driver                           0x0000000100cfccf1 uc_driver + 748785
+8   uc_driver                           0x0000000101287487 uc_driver + 6558855
+9   uc_driver                           0x000000010128b836 uc_driver + 6576182
+10  uc_driver                           0x000000010126749a uc_driver + 6427802
+11  uc_driver                           0x000000010128c2a8 uc_driver + 6578856
+12  uc_driver                           0x0000000101256930 uc_driver + 6359344
+13  uc_driver                           0x00000001012b3b78 uc_driver + 6740856
+14  uc_driver                           0x00000001012b3d0c uc_driver + 6741260
+15  uc_driver                           0x00000001012c70f1 uc_driver + 6820081
+16  libsystem_pthread.dylib             0x00007ff81492bd49 _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff81492782f thread_start + 15
+
+ERROR 2026-06-09 16:39:36,745 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/9/history/Premier-League-Seasons. Retrying in 10 seconds... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 16:41:36,030 [_config.py:<module>:92]
+No custom team name replacements found. You can configure these in /Users/phillip/Downloads/wm6/data/cache/config/teamname_replacements.json.
+
+INFO 2026-06-09 16:41:36,033 [_config.py:<module>:190]
+No custom league dict found. You can configure additional leagues in /Users/phillip/Downloads/wm6/data/cache/config/league_dict.json.
+
+INFO 2026-06-09 16:41:36,035 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 16:42:03,020 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/9/2015-2016/stats/2015-2016-Premier-League-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 16:42:18,994 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:42:35,293 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:42:41,458 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:42:47,681 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:42:53,855 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:42:59,692 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:43:05,499 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:43:21,830 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:43:38,480 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:45:19,165 [_config.py:<module>:92]
+No custom team name replacements found. You can configure these in /Users/phillip/Downloads/wm6/data/cache/config/teamname_replacements.json.
+
+INFO 2026-06-09 16:45:19,169 [_config.py:<module>:190]
+No custom league dict found. You can configure additional leagues in /Users/phillip/Downloads/wm6/data/cache/config/league_dict.json.
+
+INFO 2026-06-09 16:45:19,172 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:46:07,612 [_config.py:<module>:92]
+No custom team name replacements found. You can configure these in /Users/phillip/Downloads/wm6/data/cache/config/teamname_replacements.json.
+
+INFO 2026-06-09 16:46:07,616 [_config.py:<module>:190]
+No custom league dict found. You can configure additional leagues in /Users/phillip/Downloads/wm6/data/cache/config/league_dict.json.
+
+INFO 2026-06-09 16:46:07,620 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:46:24,561 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:46:41,062 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:46:57,585 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:47:13,676 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:47:30,153 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:47:46,518 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:48:03,133 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:48:19,585 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:48:36,043 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:48:52,459 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 16:49:18,844 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/9/2017-2018/keepers/2017-2018-Premier-League-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 16:49:35,013 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:49:51,407 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:50:07,967 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:50:24,733 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 16:50:51,826 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/9/2018-2019/misc/2018-2019-Premier-League-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 16:51:07,866 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:51:24,077 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:51:40,681 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:51:57,204 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:52:13,518 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:52:30,204 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:52:46,571 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:53:03,440 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:53:19,937 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:53:36,533 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:53:52,949 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:54:52,809 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:55:09,611 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:55:26,413 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:55:43,096 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:56:00,001 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:56:16,661 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:56:33,608 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:56:51,597 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:57:11,801 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:57:30,057 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:57:47,329 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:58:05,939 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:58:22,620 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:58:38,998 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:58:57,859 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:59:17,246 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 16:59:33,977 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:00:00,663 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:00:32,456 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/9/2024-2025/keepers/2024-2025-Premier-League-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:00:48,982 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:01:06,983 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:01:33,894 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/9/shooting/Premier-League-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:02:01,106 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:02:17,352 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:02:33,745 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:02:52,554 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:03:19,259 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:03:35,691 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:03:51,900 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:04:08,197 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:04:24,353 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:04:40,961 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:04:59,021 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:05:15,426 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:05:31,571 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:05:47,567 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:06:04,096 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:06:20,402 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:06:36,758 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:06:53,390 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:07:10,344 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:07:27,193 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:07:43,950 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:08:00,543 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:08:16,862 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:08:32,859 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:08:49,049 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:09:05,332 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:09:21,513 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:09:37,946 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:09:54,409 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:10:10,660 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:10:26,897 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:10:43,587 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:11:00,087 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:11:16,228 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:11:32,521 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:11:49,048 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:12:05,444 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:12:21,521 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:12:37,768 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:12:54,154 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:13:10,525 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:13:26,711 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:13:43,079 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:13:59,097 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:14:15,489 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:14:34,070 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:14:50,566 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:15:06,907 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:15:33,807 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/12/2023-2024/keepers/2023-2024-La-Liga-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:15:51,616 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:16:09,627 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:16:25,923 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:16:42,355 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:16:58,783 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:17:15,184 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:17:34,139 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:17:51,357 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:18:12,465 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:18:29,325 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:18:56,447 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/12/keepers/La-Liga-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:19:12,741 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:19:39,423 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:20:14,830 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/11/2015-2016/shooting/2015-2016-Serie-A-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:20:31,131 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:20:47,162 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:21:03,457 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:21:19,318 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:21:35,807 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:21:52,403 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:22:08,929 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:22:26,390 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:22:42,438 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:22:59,757 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:23:16,035 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:23:42,181 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/11/2017-2018/playingtime/2017-2018-Serie-A-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:23:58,682 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:24:15,643 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:24:31,776 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:24:48,145 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:25:04,780 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:25:21,656 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:25:37,782 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:25:53,867 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:26:10,078 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:26:26,136 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:26:42,332 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:26:58,631 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:27:14,703 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:27:30,924 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:27:47,220 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:28:03,539 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:28:19,661 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:28:35,892 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:28:52,185 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:29:08,433 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:29:27,776 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:29:43,860 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:29:59,907 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:30:16,180 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:30:36,183 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:30:52,682 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:31:10,019 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:31:28,991 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:31:48,472 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:32:05,856 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:32:22,157 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:32:38,437 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:32:54,871 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:33:11,289 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:33:27,584 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:33:43,893 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:34:00,280 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:34:16,312 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:34:32,703 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:34:49,126 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:35:05,643 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:35:21,966 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:35:38,250 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:36:04,468 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:36:20,895 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:36:37,397 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:36:53,888 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:37:10,143 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:37:26,531 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:37:42,747 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:37:59,563 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:38:34,779 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/20/2016-2017/misc/2016-2017-Bundesliga-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+ERROR 2026-06-09 17:39:01,355 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/20/2016-2017/misc/2016-2017-Bundesliga-Stats. Retrying in 10 seconds... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:39:27,651 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:39:43,605 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:39:59,744 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:40:16,453 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:40:32,841 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:40:49,119 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:41:05,419 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:41:21,485 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:41:37,514 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:41:53,766 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:42:20,244 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/20/2018-2019/misc/2018-2019-Bundesliga-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:42:36,408 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:42:55,837 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:43:12,293 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:43:28,640 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:43:45,170 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:44:01,662 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:44:17,898 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:44:34,526 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:44:52,071 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:45:09,102 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:45:25,864 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:45:42,309 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:45:58,709 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:46:15,022 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:46:31,509 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:46:47,697 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:47:03,849 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:47:20,106 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:47:36,516 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:47:52,914 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:48:09,314 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:48:25,302 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:48:51,583 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/20/2023-2024/stats/2023-2024-Bundesliga-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:49:07,926 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:49:24,108 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:49:50,264 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/20/2023-2024/playingtime/2023-2024-Bundesliga-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:50:07,128 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:50:23,451 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:50:39,480 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:50:55,704 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:51:14,002 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:51:30,391 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:51:46,872 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:52:03,195 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:52:19,746 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:52:36,126 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:52:52,577 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:53:08,880 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 17:53:35,338 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/20/keepers/Bundesliga-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 17:53:51,909 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:54:18,432 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:54:34,783 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:54:50,891 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:55:07,279 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:55:23,639 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:55:39,692 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:55:56,423 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:56:12,692 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:56:28,951 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:56:45,642 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:57:01,663 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:57:17,938 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:57:34,521 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:57:50,637 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:58:07,893 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:58:24,393 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:58:40,721 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:58:58,854 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:59:17,294 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 17:59:44,146 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:00:00,568 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:00:19,584 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:00:37,153 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:00:53,526 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:01:14,252 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:01:30,722 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:01:49,879 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:02:06,372 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:02:22,742 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:02:38,761 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:02:56,941 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:03:13,411 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:03:29,702 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:03:46,299 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:04:02,623 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:04:18,844 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:04:36,389 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:04:53,481 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:05:09,938 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:05:25,972 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:05:42,326 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+ERROR 2026-06-09 18:06:08,535 [_common.py:_download_and_save:623]
+Error while scraping https://fbref.com/en/comps/13/2023-2024/shooting/2023-2024-Ligue-1-Stats. Retrying in 0 seconds... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 607, in _download_and_save
+    response = self._validate_page(url).encode("utf-8")
+               ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/fbref.py", line 1031, in _validate_page
+    raise Exception(
+    ...<2 lines>...
+    )
+Exception: Could not retrieve page content within timeout. Possible reasons: failed CAPTCHA, IP block or network issues.
+INFO 2026-06-09 18:06:24,952 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:06:41,207 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:06:57,618 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:07:13,684 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:07:30,031 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:07:46,405 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:08:02,637 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:08:18,906 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:08:35,141 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:08:51,455 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:09:08,209 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:09:24,530 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:09:40,963 [_common.py:__init__:250]
+Saving cached data to /Users/phillip/Downloads/wm6/data/cache/data/FBref
+
+INFO 2026-06-09 18:43:58,665 [_config.py:<module>:92]
+No custom team name replacements found. You can configure these in data/cache/config/teamname_replacements.json.
+
+INFO 2026-06-09 18:43:58,669 [_config.py:<module>:190]
+No custom league dict found. You can configure additional leagues in data/cache/config/league_dict.json.
+
+INFO 2026-06-09 18:43:58,672 [_common.py:__init__:250]
+Saving cached data to data/cache/data/MatchHistory
+
+INFO 2026-06-09 18:43:58,673 [libraries.py:load:435]
+Downloading required library version v1.13.1...
+
+INFO 2026-06-09 18:43:58,673 [libraries.py:download:314]
+System Info - Platform: darwin, Machine: arm64, File Ext : dylib.
+
+INFO 2026-06-09 18:43:59,407 [libraries.py:export_config:193]
+Saved release config to /Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/tls_requests/bin/release.json
+
+INFO 2026-06-09 18:43:59,412 [libraries.py:fetch_api:239]
+Fetched release data from GitHub API.
+
+INFO 2026-06-09 18:43:59,413 [libraries.py:download:328]
+Trying to download library from: https://github.com/bogdanfinn/tls-client/releases/download/v1.13.1/tls-client-darwin-arm64-1.13.1.dylib
+
+INFO 2026-06-09 18:44:01,827 [libraries.py:_load_library:397]
+Successfully loaded TLS library: /Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/tls_requests/bin/tls-client-darwin-arm64-1.13.1.dylib
+
+WARNING 2026-06-09 18:44:01,829 [_py_warnings.py:_showwarnmsg:230]
+/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py:144: UserWarning: Season id "2021" is ambiguous: interpreting as "20-21"
+  warnings.warn(msg, stacklevel=1)
+
+
+ERROR 2026-06-09 18:44:01,953 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/1819/E0.csv. Retrying... (attempt 1 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/tls_requests/models/response.py", line 207, in raise_for_status
+    raise HTTPError(
+    ...<6 lines>...
+    )
+tls_requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://www.football-data.co.uk/mmz4281/1819/E0.csv
+ERROR 2026-06-09 18:44:02,051 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/1819/E0.csv. Retrying... (attempt 2 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/tls_requests/models/response.py", line 207, in raise_for_status
+    raise HTTPError(
+    ...<6 lines>...
+    )
+tls_requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://www.football-data.co.uk/mmz4281/1819/E0.csv
+ERROR 2026-06-09 18:44:02,167 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/1819/E0.csv. Retrying... (attempt 3 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/tls_requests/models/response.py", line 207, in raise_for_status
+    raise HTTPError(
+    ...<6 lines>...
+    )
+tls_requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://www.football-data.co.uk/mmz4281/1819/E0.csv
+ERROR 2026-06-09 18:44:02,244 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/1819/E0.csv. Retrying... (attempt 4 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/tls_requests/models/response.py", line 207, in raise_for_status
+    raise HTTPError(
+    ...<6 lines>...
+    )
+tls_requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://www.football-data.co.uk/mmz4281/1819/E0.csv
+ERROR 2026-06-09 18:44:02,324 [_common.py:_download_and_save:527]
+Error while scraping https://www.football-data.co.uk/mmz4281/1819/E0.csv. Retrying... (attempt 5 of 5).
+Traceback (most recent call last):
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/soccerdata/_common.py", line 507, in _download_and_save
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/phillip/Downloads/wm6/.venv/lib/python3.14/site-packages/tls_requests/models/response.py", line 207, in raise_for_status
+    raise HTTPError(
+    ...<6 lines>...
+    )
+tls_requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://www.football-data.co.uk/mmz4281/1819/E0.csv
+INFO 2026-06-09 18:50:13,412 [_config.py:<module>:92]
+No custom team name replacements found. You can configure these in data/cache/config/teamname_replacements.json.
+
+INFO 2026-06-09 18:50:13,417 [_config.py:<module>:190]
+No custom league dict found. You can configure additional leagues in data/cache/config/league_dict.json.
+

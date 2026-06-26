@@ -1,0 +1,24 @@
+before=wm2026_simulation_before_calibration_20260613_122503.txt
+after=wm2026_simulation_after_calibration_20260613_122742.txt
+max_abs_delta_pp=0.780
+mean_abs_delta_pp=0.254
+
+Top increases (Titel-%-Punkte):
+  Brazil: 8.34 -> 9.12 (+0.78)
+  Argentina: 16.94 -> 17.68 (+0.74)
+  Colombia: 3.79 -> 4.31 (+0.52)
+  Algeria: 0.00 -> 0.24 (+0.24)
+  Norway: 0.80 -> 1.03 (+0.23)
+  Morocco: 1.90 -> 2.12 (+0.22)
+  Mexico: 1.09 -> 1.28 (+0.19)
+  Japan: 1.25 -> 1.44 (+0.19)
+
+Top decreases (Titel-%-Punkte):
+  France: 9.83 -> 9.12 (-0.71)
+  Spain: 21.29 -> 20.87 (-0.42)
+  Uruguay: 1.63 -> 1.23 (-0.40)
+  Germany: 5.07 -> 4.71 (-0.36)
+  Netherlands: 3.89 -> 3.64 (-0.25)
+  Paraguay: 0.23 -> 0.00 (-0.23)
+  Switzerland: 1.41 -> 1.26 (-0.15)
+  Portugal: 6.02 -> 5.88 (-0.14)

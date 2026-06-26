@@ -1,0 +1,1509 @@
+[06/09/26 16:46:07] INFO     No custom team name replacements      _config.py:92
+                             found. You can configure these in                  
+                             /Users/phillip/Downloads/wm6/data/cac              
+                             he/config/teamname_replacements.json.              
+                    INFO     No custom league dict found. You can _config.py:190
+                             configure additional leagues in                    
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/config/league_dict.json.                       
+=== FBref: Klub-Ligen (Spieler-Saison-Stats) ===
+  [1/275] skip ENG-Premier_League__2015-2016__standard.parquet
+  [2/275] skip ENG-Premier_League__2015-2016__shooting.parquet
+  [3/275] skip ENG-Premier_League__2015-2016__playing_time.parquet
+  [4/275] skip ENG-Premier_League__2015-2016__misc.parquet
+                    INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [5/275] OK   ENG-Premier_League__2015-2016__keeper.parquet  (47 Zeilen)
+[06/09/26 16:46:24] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [6/275] OK   ENG-Premier_League__2016-2017__standard.parquet  (543 Zeilen)
+[06/09/26 16:46:41] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [7/275] OK   ENG-Premier_League__2016-2017__shooting.parquet  (543 Zeilen)
+[06/09/26 16:46:57] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [8/275] OK   ENG-Premier_League__2016-2017__playing_time.parquet  (643 Zeilen)
+[06/09/26 16:47:13] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [9/275] OK   ENG-Premier_League__2016-2017__misc.parquet  (543 Zeilen)
+[06/09/26 16:47:30] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [10/275] OK   ENG-Premier_League__2016-2017__keeper.parquet  (42 Zeilen)
+[06/09/26 16:47:46] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [11/275] OK   ENG-Premier_League__2017-2018__standard.parquet  (529 Zeilen)
+[06/09/26 16:48:03] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [12/275] OK   ENG-Premier_League__2017-2018__shooting.parquet  (529 Zeilen)
+[06/09/26 16:48:19] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [13/275] OK   ENG-Premier_League__2017-2018__playing_time.parquet  (617 Zeilen)
+[06/09/26 16:48:36] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [14/275] OK   ENG-Premier_League__2017-2018__misc.parquet  (529 Zeilen)
+[06/09/26 16:48:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 16:49:18] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/9/2017-20               
+                             18/keepers/2017-2018-Premier-League-               
+                             Stats. Retrying in 0 seconds...                    
+                             (attempt 1 of 5).                                  
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [15/275] OK   ENG-Premier_League__2017-2018__keeper.parquet  (38 Zeilen)
+[06/09/26 16:49:35] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [16/275] OK   ENG-Premier_League__2018-2019__standard.parquet  (508 Zeilen)
+[06/09/26 16:49:51] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [17/275] OK   ENG-Premier_League__2018-2019__shooting.parquet  (508 Zeilen)
+[06/09/26 16:50:07] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [18/275] OK   ENG-Premier_League__2018-2019__playing_time.parquet  (575 Zeilen)
+[06/09/26 16:50:24] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 16:50:51] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/9/2018-20               
+                             19/misc/2018-2019-Premier-League-Sta               
+                             ts. Retrying in 0 seconds...                       
+                             (attempt 1 of 5).                                  
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [19/275] OK   ENG-Premier_League__2018-2019__misc.parquet  (508 Zeilen)
+[06/09/26 16:51:07] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [20/275] OK   ENG-Premier_League__2018-2019__keeper.parquet  (38 Zeilen)
+[06/09/26 16:51:24] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [21/275] OK   ENG-Premier_League__2019-2020__standard.parquet  (522 Zeilen)
+[06/09/26 16:51:40] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [22/275] OK   ENG-Premier_League__2019-2020__shooting.parquet  (522 Zeilen)
+[06/09/26 16:51:57] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [23/275] OK   ENG-Premier_League__2019-2020__playing_time.parquet  (621 Zeilen)
+[06/09/26 16:52:13] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [24/275] OK   ENG-Premier_League__2019-2020__misc.parquet  (522 Zeilen)
+[06/09/26 16:52:30] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [25/275] OK   ENG-Premier_League__2019-2020__keeper.parquet  (37 Zeilen)
+[06/09/26 16:52:46] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [26/275] OK   ENG-Premier_League__2020-2021__standard.parquet  (532 Zeilen)
+[06/09/26 16:53:03] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [27/275] OK   ENG-Premier_League__2020-2021__shooting.parquet  (532 Zeilen)
+[06/09/26 16:53:19] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [28/275] OK   ENG-Premier_League__2020-2021__playing_time.parquet  (652 Zeilen)
+[06/09/26 16:53:36] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [29/275] OK   ENG-Premier_League__2020-2021__misc.parquet  (532 Zeilen)
+[06/09/26 16:53:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [30/275] OK   ENG-Premier_League__2020-2021__keeper.parquet  (42 Zeilen)
+[06/09/26 16:54:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [31/275] OK   ENG-Premier_League__2021-2022__standard.parquet  (546 Zeilen)
+[06/09/26 16:55:09] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [32/275] OK   ENG-Premier_League__2021-2022__shooting.parquet  (546 Zeilen)
+[06/09/26 16:55:26] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [33/275] OK   ENG-Premier_League__2021-2022__playing_time.parquet  (691 Zeilen)
+[06/09/26 16:55:43] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [34/275] OK   ENG-Premier_League__2021-2022__misc.parquet  (546 Zeilen)
+[06/09/26 16:56:00] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [35/275] OK   ENG-Premier_League__2021-2022__keeper.parquet  (42 Zeilen)
+[06/09/26 16:56:16] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [36/275] OK   ENG-Premier_League__2022-2023__standard.parquet  (569 Zeilen)
+[06/09/26 16:56:33] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [37/275] OK   ENG-Premier_League__2022-2023__shooting.parquet  (569 Zeilen)
+[06/09/26 16:56:51] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [38/275] OK   ENG-Premier_League__2022-2023__playing_time.parquet  (723 Zeilen)
+[06/09/26 16:57:11] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [39/275] OK   ENG-Premier_League__2022-2023__misc.parquet  (569 Zeilen)
+[06/09/26 16:57:30] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [40/275] OK   ENG-Premier_League__2022-2023__keeper.parquet  (39 Zeilen)
+  [41/275] skip ENG-Premier_League__2023-2024__standard.parquet
+  [42/275] skip ENG-Premier_League__2023-2024__shooting.parquet
+[06/09/26 16:57:47] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [43/275] OK   ENG-Premier_League__2023-2024__playing_time.parquet  (746 Zeilen)
+[06/09/26 16:58:05] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [44/275] OK   ENG-Premier_League__2023-2024__misc.parquet  (580 Zeilen)
+[06/09/26 16:58:22] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [45/275] OK   ENG-Premier_League__2023-2024__keeper.parquet  (40 Zeilen)
+[06/09/26 16:58:38] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [46/275] OK   ENG-Premier_League__2024-2025__standard.parquet  (574 Zeilen)
+[06/09/26 16:58:57] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [47/275] OK   ENG-Premier_League__2024-2025__shooting.parquet  (574 Zeilen)
+[06/09/26 16:59:17] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [48/275] OK   ENG-Premier_League__2024-2025__playing_time.parquet  (702 Zeilen)
+[06/09/26 16:59:33] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [49/275] OK   ENG-Premier_League__2024-2025__misc.parquet  (574 Zeilen)
+[06/09/26 17:00:00] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:00:32] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/9/2024-20               
+                             25/keepers/2024-2025-Premier-League-               
+                             Stats. Retrying in 0 seconds...                    
+                             (attempt 1 of 5).                                  
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [50/275] OK   ENG-Premier_League__2024-2025__keeper.parquet  (44 Zeilen)
+[06/09/26 17:00:48] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [51/275] OK   ENG-Premier_League__2025-2026__standard.parquet  (551 Zeilen)
+[06/09/26 17:01:06] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:01:33] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/9/shootin               
+                             g/Premier-League-Stats. Retrying in                
+                             0 seconds... (attempt 1 of 5).                     
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [52/275] OK   ENG-Premier_League__2025-2026__shooting.parquet  (551 Zeilen)
+[06/09/26 17:02:01] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [53/275] OK   ENG-Premier_League__2025-2026__playing_time.parquet  (693 Zeilen)
+[06/09/26 17:02:17] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [54/275] OK   ENG-Premier_League__2025-2026__misc.parquet  (551 Zeilen)
+[06/09/26 17:02:33] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [55/275] OK   ENG-Premier_League__2025-2026__keeper.parquet  (40 Zeilen)
+[06/09/26 17:02:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [56/275] OK   ESP-La_Liga__2015-2016__standard.parquet  (546 Zeilen)
+[06/09/26 17:03:19] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [57/275] OK   ESP-La_Liga__2015-2016__shooting.parquet  (546 Zeilen)
+[06/09/26 17:03:35] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [58/275] OK   ESP-La_Liga__2015-2016__playing_time.parquet  (614 Zeilen)
+[06/09/26 17:03:51] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [59/275] OK   ESP-La_Liga__2015-2016__misc.parquet  (546 Zeilen)
+[06/09/26 17:04:08] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [60/275] OK   ESP-La_Liga__2015-2016__keeper.parquet  (43 Zeilen)
+[06/09/26 17:04:24] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [61/275] OK   ESP-La_Liga__2016-2017__standard.parquet  (555 Zeilen)
+[06/09/26 17:04:40] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [62/275] OK   ESP-La_Liga__2016-2017__shooting.parquet  (555 Zeilen)
+[06/09/26 17:04:59] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [63/275] OK   ESP-La_Liga__2016-2017__playing_time.parquet  (622 Zeilen)
+[06/09/26 17:05:15] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [64/275] OK   ESP-La_Liga__2016-2017__misc.parquet  (555 Zeilen)
+[06/09/26 17:05:31] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [65/275] OK   ESP-La_Liga__2016-2017__keeper.parquet  (49 Zeilen)
+[06/09/26 17:05:47] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [66/275] OK   ESP-La_Liga__2017-2018__standard.parquet  (573 Zeilen)
+[06/09/26 17:06:04] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [67/275] OK   ESP-La_Liga__2017-2018__shooting.parquet  (573 Zeilen)
+[06/09/26 17:06:20] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [68/275] OK   ESP-La_Liga__2017-2018__playing_time.parquet  (640 Zeilen)
+[06/09/26 17:06:36] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [69/275] OK   ESP-La_Liga__2017-2018__misc.parquet  (573 Zeilen)
+[06/09/26 17:06:53] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [70/275] OK   ESP-La_Liga__2017-2018__keeper.parquet  (51 Zeilen)
+[06/09/26 17:07:10] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [71/275] OK   ESP-La_Liga__2018-2019__standard.parquet  (544 Zeilen)
+[06/09/26 17:07:27] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [72/275] OK   ESP-La_Liga__2018-2019__shooting.parquet  (544 Zeilen)
+[06/09/26 17:07:43] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [73/275] OK   ESP-La_Liga__2018-2019__playing_time.parquet  (613 Zeilen)
+[06/09/26 17:08:00] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [74/275] OK   ESP-La_Liga__2018-2019__misc.parquet  (544 Zeilen)
+[06/09/26 17:08:16] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [75/275] OK   ESP-La_Liga__2018-2019__keeper.parquet  (43 Zeilen)
+[06/09/26 17:08:32] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [76/275] OK   ESP-La_Liga__2019-2020__standard.parquet  (570 Zeilen)
+[06/09/26 17:08:49] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [77/275] OK   ESP-La_Liga__2019-2020__shooting.parquet  (570 Zeilen)
+[06/09/26 17:09:05] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [78/275] OK   ESP-La_Liga__2019-2020__playing_time.parquet  (666 Zeilen)
+[06/09/26 17:09:21] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [79/275] OK   ESP-La_Liga__2019-2020__misc.parquet  (570 Zeilen)
+[06/09/26 17:09:37] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [80/275] OK   ESP-La_Liga__2019-2020__keeper.parquet  (44 Zeilen)
+[06/09/26 17:09:54] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [81/275] OK   ESP-La_Liga__2020-2021__standard.parquet  (582 Zeilen)
+[06/09/26 17:10:10] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [82/275] OK   ESP-La_Liga__2020-2021__shooting.parquet  (582 Zeilen)
+[06/09/26 17:10:26] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [83/275] OK   ESP-La_Liga__2020-2021__playing_time.parquet  (719 Zeilen)
+[06/09/26 17:10:43] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [84/275] OK   ESP-La_Liga__2020-2021__misc.parquet  (582 Zeilen)
+[06/09/26 17:11:00] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [85/275] OK   ESP-La_Liga__2020-2021__keeper.parquet  (41 Zeilen)
+[06/09/26 17:11:16] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [86/275] OK   ESP-La_Liga__2021-2022__standard.parquet  (617 Zeilen)
+[06/09/26 17:11:32] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [87/275] OK   ESP-La_Liga__2021-2022__shooting.parquet  (617 Zeilen)
+[06/09/26 17:11:49] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [88/275] OK   ESP-La_Liga__2021-2022__playing_time.parquet  (762 Zeilen)
+[06/09/26 17:12:05] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [89/275] OK   ESP-La_Liga__2021-2022__misc.parquet  (617 Zeilen)
+[06/09/26 17:12:21] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [90/275] OK   ESP-La_Liga__2021-2022__keeper.parquet  (45 Zeilen)
+[06/09/26 17:12:37] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [91/275] OK   ESP-La_Liga__2022-2023__standard.parquet  (596 Zeilen)
+[06/09/26 17:12:54] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [92/275] OK   ESP-La_Liga__2022-2023__shooting.parquet  (596 Zeilen)
+[06/09/26 17:13:10] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [93/275] OK   ESP-La_Liga__2022-2023__playing_time.parquet  (728 Zeilen)
+[06/09/26 17:13:26] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [94/275] OK   ESP-La_Liga__2022-2023__misc.parquet  (596 Zeilen)
+[06/09/26 17:13:43] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [95/275] OK   ESP-La_Liga__2022-2023__keeper.parquet  (44 Zeilen)
+[06/09/26 17:13:59] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [96/275] OK   ESP-La_Liga__2023-2024__standard.parquet  (609 Zeilen)
+[06/09/26 17:14:15] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [97/275] OK   ESP-La_Liga__2023-2024__shooting.parquet  (609 Zeilen)
+[06/09/26 17:14:34] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [98/275] OK   ESP-La_Liga__2023-2024__playing_time.parquet  (741 Zeilen)
+[06/09/26 17:14:50] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [99/275] OK   ESP-La_Liga__2023-2024__misc.parquet  (609 Zeilen)
+[06/09/26 17:15:06] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:15:33] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/12/2023-2               
+                             024/keepers/2023-2024-La-Liga-Stats.               
+                              Retrying in 0 seconds... (attempt 1               
+                             of 5).                                             
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [100/275] OK   ESP-La_Liga__2023-2024__keeper.parquet  (46 Zeilen)
+[06/09/26 17:15:51] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [101/275] OK   ESP-La_Liga__2024-2025__standard.parquet  (601 Zeilen)
+[06/09/26 17:16:09] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [102/275] OK   ESP-La_Liga__2024-2025__shooting.parquet  (601 Zeilen)
+[06/09/26 17:16:25] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [103/275] OK   ESP-La_Liga__2024-2025__playing_time.parquet  (749 Zeilen)
+[06/09/26 17:16:42] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [104/275] OK   ESP-La_Liga__2024-2025__misc.parquet  (601 Zeilen)
+[06/09/26 17:16:58] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [105/275] OK   ESP-La_Liga__2024-2025__keeper.parquet  (45 Zeilen)
+[06/09/26 17:17:15] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [106/275] OK   ESP-La_Liga__2025-2026__standard.parquet  (611 Zeilen)
+[06/09/26 17:17:34] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [107/275] OK   ESP-La_Liga__2025-2026__shooting.parquet  (611 Zeilen)
+[06/09/26 17:17:51] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [108/275] OK   ESP-La_Liga__2025-2026__playing_time.parquet  (767 Zeilen)
+[06/09/26 17:18:12] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [109/275] OK   ESP-La_Liga__2025-2026__misc.parquet  (611 Zeilen)
+[06/09/26 17:18:29] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:18:56] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/12/keeper               
+                             s/La-Liga-Stats. Retrying in 0                     
+                             seconds... (attempt 1 of 5).                       
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [110/275] OK   ESP-La_Liga__2025-2026__keeper.parquet  (39 Zeilen)
+[06/09/26 17:19:12] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [111/275] OK   ITA-Serie_A__2015-2016__standard.parquet  (584 Zeilen)
+[06/09/26 17:19:39] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:20:14] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/11/2015-2               
+                             016/shooting/2015-2016-Serie-A-Stats               
+                             . Retrying in 0 seconds... (attempt                
+                             1 of 5).                                           
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [112/275] OK   ITA-Serie_A__2015-2016__shooting.parquet  (584 Zeilen)
+[06/09/26 17:20:31] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [113/275] OK   ITA-Serie_A__2015-2016__playing_time.parquet  (746 Zeilen)
+[06/09/26 17:20:47] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [114/275] OK   ITA-Serie_A__2015-2016__misc.parquet  (584 Zeilen)
+[06/09/26 17:21:03] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [115/275] OK   ITA-Serie_A__2015-2016__keeper.parquet  (49 Zeilen)
+[06/09/26 17:21:19] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [116/275] OK   ITA-Serie_A__2016-2017__standard.parquet  (582 Zeilen)
+[06/09/26 17:21:35] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [117/275] OK   ITA-Serie_A__2016-2017__shooting.parquet  (582 Zeilen)
+[06/09/26 17:21:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [118/275] OK   ITA-Serie_A__2016-2017__playing_time.parquet  (782 Zeilen)
+[06/09/26 17:22:08] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [119/275] OK   ITA-Serie_A__2016-2017__misc.parquet  (582 Zeilen)
+[06/09/26 17:22:26] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [120/275] OK   ITA-Serie_A__2016-2017__keeper.parquet  (45 Zeilen)
+[06/09/26 17:22:42] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [121/275] OK   ITA-Serie_A__2017-2018__standard.parquet  (553 Zeilen)
+[06/09/26 17:22:59] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [122/275] OK   ITA-Serie_A__2017-2018__shooting.parquet  (553 Zeilen)
+[06/09/26 17:23:16] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:23:42] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/11/2017-2               
+                             018/playingtime/2017-2018-Serie-A-St               
+                             ats. Retrying in 0 seconds...                      
+                             (attempt 1 of 5).                                  
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [123/275] OK   ITA-Serie_A__2017-2018__playing_time.parquet  (717 Zeilen)
+[06/09/26 17:23:58] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [124/275] OK   ITA-Serie_A__2017-2018__misc.parquet  (553 Zeilen)
+[06/09/26 17:24:15] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [125/275] OK   ITA-Serie_A__2017-2018__keeper.parquet  (42 Zeilen)
+[06/09/26 17:24:31] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [126/275] OK   ITA-Serie_A__2018-2019__standard.parquet  (569 Zeilen)
+[06/09/26 17:24:48] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [127/275] OK   ITA-Serie_A__2018-2019__shooting.parquet  (569 Zeilen)
+[06/09/26 17:25:04] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [128/275] OK   ITA-Serie_A__2018-2019__playing_time.parquet  (718 Zeilen)
+[06/09/26 17:25:21] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [129/275] OK   ITA-Serie_A__2018-2019__misc.parquet  (569 Zeilen)
+[06/09/26 17:25:37] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [130/275] OK   ITA-Serie_A__2018-2019__keeper.parquet  (47 Zeilen)
+[06/09/26 17:25:53] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [131/275] OK   ITA-Serie_A__2019-2020__standard.parquet  (600 Zeilen)
+[06/09/26 17:26:10] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [132/275] OK   ITA-Serie_A__2019-2020__shooting.parquet  (600 Zeilen)
+[06/09/26 17:26:26] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [133/275] OK   ITA-Serie_A__2019-2020__playing_time.parquet  (743 Zeilen)
+[06/09/26 17:26:42] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [134/275] OK   ITA-Serie_A__2019-2020__misc.parquet  (600 Zeilen)
+[06/09/26 17:26:58] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [135/275] OK   ITA-Serie_A__2019-2020__keeper.parquet  (48 Zeilen)
+[06/09/26 17:27:14] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [136/275] OK   ITA-Serie_A__2020-2021__standard.parquet  (619 Zeilen)
+[06/09/26 17:27:30] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [137/275] OK   ITA-Serie_A__2020-2021__shooting.parquet  (619 Zeilen)
+[06/09/26 17:27:47] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [138/275] OK   ITA-Serie_A__2020-2021__playing_time.parquet  (800 Zeilen)
+[06/09/26 17:28:03] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [139/275] OK   ITA-Serie_A__2020-2021__misc.parquet  (619 Zeilen)
+[06/09/26 17:28:19] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [140/275] OK   ITA-Serie_A__2020-2021__keeper.parquet  (51 Zeilen)
+[06/09/26 17:28:35] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [141/275] OK   ITA-Serie_A__2021-2022__standard.parquet  (632 Zeilen)
+[06/09/26 17:28:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [142/275] OK   ITA-Serie_A__2021-2022__shooting.parquet  (632 Zeilen)
+[06/09/26 17:29:08] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [143/275] OK   ITA-Serie_A__2021-2022__playing_time.parquet  (808 Zeilen)
+[06/09/26 17:29:27] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [144/275] OK   ITA-Serie_A__2021-2022__misc.parquet  (632 Zeilen)
+[06/09/26 17:29:43] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [145/275] OK   ITA-Serie_A__2021-2022__keeper.parquet  (49 Zeilen)
+[06/09/26 17:29:59] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [146/275] OK   ITA-Serie_A__2022-2023__standard.parquet  (603 Zeilen)
+[06/09/26 17:30:16] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [147/275] OK   ITA-Serie_A__2022-2023__shooting.parquet  (603 Zeilen)
+[06/09/26 17:30:36] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [148/275] OK   ITA-Serie_A__2022-2023__playing_time.parquet  (761 Zeilen)
+[06/09/26 17:30:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [149/275] OK   ITA-Serie_A__2022-2023__misc.parquet  (603 Zeilen)
+[06/09/26 17:31:10] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [150/275] OK   ITA-Serie_A__2022-2023__keeper.parquet  (49 Zeilen)
+[06/09/26 17:31:28] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [151/275] OK   ITA-Serie_A__2023-2024__standard.parquet  (616 Zeilen)
+[06/09/26 17:31:48] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [152/275] OK   ITA-Serie_A__2023-2024__shooting.parquet  (616 Zeilen)
+[06/09/26 17:32:05] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [153/275] OK   ITA-Serie_A__2023-2024__playing_time.parquet  (787 Zeilen)
+[06/09/26 17:32:22] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [154/275] OK   ITA-Serie_A__2023-2024__misc.parquet  (616 Zeilen)
+[06/09/26 17:32:38] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [155/275] OK   ITA-Serie_A__2023-2024__keeper.parquet  (51 Zeilen)
+[06/09/26 17:32:54] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [156/275] OK   ITA-Serie_A__2024-2025__standard.parquet  (634 Zeilen)
+[06/09/26 17:33:11] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [157/275] OK   ITA-Serie_A__2024-2025__shooting.parquet  (634 Zeilen)
+[06/09/26 17:33:27] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [158/275] OK   ITA-Serie_A__2024-2025__playing_time.parquet  (812 Zeilen)
+[06/09/26 17:33:43] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [159/275] OK   ITA-Serie_A__2024-2025__misc.parquet  (634 Zeilen)
+[06/09/26 17:34:00] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [160/275] OK   ITA-Serie_A__2024-2025__keeper.parquet  (49 Zeilen)
+[06/09/26 17:34:16] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [161/275] OK   ITA-Serie_A__2025-2026__standard.parquet  (609 Zeilen)
+[06/09/26 17:34:32] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [162/275] OK   ITA-Serie_A__2025-2026__shooting.parquet  (609 Zeilen)
+[06/09/26 17:34:49] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [163/275] OK   ITA-Serie_A__2025-2026__playing_time.parquet  (803 Zeilen)
+[06/09/26 17:35:05] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [164/275] OK   ITA-Serie_A__2025-2026__misc.parquet  (609 Zeilen)
+[06/09/26 17:35:21] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [165/275] OK   ITA-Serie_A__2025-2026__keeper.parquet  (46 Zeilen)
+[06/09/26 17:35:38] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [166/275] OK   GER-Bundesliga__2015-2016__standard.parquet  (492 Zeilen)
+[06/09/26 17:36:04] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [167/275] OK   GER-Bundesliga__2015-2016__shooting.parquet  (492 Zeilen)
+[06/09/26 17:36:20] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [168/275] OK   GER-Bundesliga__2015-2016__playing_time.parquet  (556 Zeilen)
+[06/09/26 17:36:37] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [169/275] OK   GER-Bundesliga__2015-2016__misc.parquet  (492 Zeilen)
+[06/09/26 17:36:53] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [170/275] OK   GER-Bundesliga__2015-2016__keeper.parquet  (35 Zeilen)
+[06/09/26 17:37:10] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [171/275] OK   GER-Bundesliga__2016-2017__standard.parquet  (475 Zeilen)
+[06/09/26 17:37:26] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [172/275] OK   GER-Bundesliga__2016-2017__shooting.parquet  (475 Zeilen)
+[06/09/26 17:37:42] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [173/275] OK   GER-Bundesliga__2016-2017__playing_time.parquet  (552 Zeilen)
+[06/09/26 17:37:59] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:38:34] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/20/2016-2               
+                             017/misc/2016-2017-Bundesliga-Stats.               
+                              Retrying in 0 seconds... (attempt 1               
+                             of 5).                                             
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+[06/09/26 17:39:01] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/20/2016-2               
+                             017/misc/2016-2017-Bundesliga-Stats.               
+                              Retrying in 10 seconds... (attempt                
+                             2 of 5).                                           
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [174/275] OK   GER-Bundesliga__2016-2017__misc.parquet  (475 Zeilen)
+[06/09/26 17:39:27] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [175/275] OK   GER-Bundesliga__2016-2017__keeper.parquet  (33 Zeilen)
+[06/09/26 17:39:43] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [176/275] OK   GER-Bundesliga__2017-2018__standard.parquet  (484 Zeilen)
+[06/09/26 17:39:59] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [177/275] OK   GER-Bundesliga__2017-2018__shooting.parquet  (484 Zeilen)
+[06/09/26 17:40:16] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [178/275] OK   GER-Bundesliga__2017-2018__playing_time.parquet  (550 Zeilen)
+[06/09/26 17:40:32] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [179/275] OK   GER-Bundesliga__2017-2018__misc.parquet  (484 Zeilen)
+[06/09/26 17:40:49] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [180/275] OK   GER-Bundesliga__2017-2018__keeper.parquet  (32 Zeilen)
+[06/09/26 17:41:05] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [181/275] OK   GER-Bundesliga__2018-2019__standard.parquet  (474 Zeilen)
+[06/09/26 17:41:21] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [182/275] OK   GER-Bundesliga__2018-2019__shooting.parquet  (474 Zeilen)
+[06/09/26 17:41:37] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [183/275] OK   GER-Bundesliga__2018-2019__playing_time.parquet  (534 Zeilen)
+[06/09/26 17:41:53] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:42:20] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/20/2018-2               
+                             019/misc/2018-2019-Bundesliga-Stats.               
+                              Retrying in 0 seconds... (attempt 1               
+                             of 5).                                             
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [184/275] OK   GER-Bundesliga__2018-2019__misc.parquet  (474 Zeilen)
+[06/09/26 17:42:36] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [185/275] OK   GER-Bundesliga__2018-2019__keeper.parquet  (37 Zeilen)
+[06/09/26 17:42:55] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [186/275] OK   GER-Bundesliga__2019-2020__standard.parquet  (498 Zeilen)
+[06/09/26 17:43:12] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [187/275] OK   GER-Bundesliga__2019-2020__shooting.parquet  (498 Zeilen)
+[06/09/26 17:43:28] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [188/275] OK   GER-Bundesliga__2019-2020__playing_time.parquet  (594 Zeilen)
+[06/09/26 17:43:45] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [189/275] OK   GER-Bundesliga__2019-2020__misc.parquet  (498 Zeilen)
+[06/09/26 17:44:01] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [190/275] OK   GER-Bundesliga__2019-2020__keeper.parquet  (36 Zeilen)
+[06/09/26 17:44:17] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [191/275] OK   GER-Bundesliga__2020-2021__standard.parquet  (505 Zeilen)
+[06/09/26 17:44:34] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [192/275] OK   GER-Bundesliga__2020-2021__shooting.parquet  (505 Zeilen)
+[06/09/26 17:44:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [193/275] OK   GER-Bundesliga__2020-2021__playing_time.parquet  (577 Zeilen)
+[06/09/26 17:45:09] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [194/275] OK   GER-Bundesliga__2020-2021__misc.parquet  (505 Zeilen)
+[06/09/26 17:45:25] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [195/275] OK   GER-Bundesliga__2020-2021__keeper.parquet  (35 Zeilen)
+[06/09/26 17:45:42] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [196/275] OK   GER-Bundesliga__2021-2022__standard.parquet  (523 Zeilen)
+[06/09/26 17:45:58] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [197/275] OK   GER-Bundesliga__2021-2022__shooting.parquet  (523 Zeilen)
+[06/09/26 17:46:15] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [198/275] OK   GER-Bundesliga__2021-2022__playing_time.parquet  (601 Zeilen)
+[06/09/26 17:46:31] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [199/275] OK   GER-Bundesliga__2021-2022__misc.parquet  (523 Zeilen)
+[06/09/26 17:46:47] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [200/275] OK   GER-Bundesliga__2021-2022__keeper.parquet  (41 Zeilen)
+[06/09/26 17:47:03] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [201/275] OK   GER-Bundesliga__2022-2023__standard.parquet  (515 Zeilen)
+[06/09/26 17:47:20] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [202/275] OK   GER-Bundesliga__2022-2023__shooting.parquet  (515 Zeilen)
+[06/09/26 17:47:36] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [203/275] OK   GER-Bundesliga__2022-2023__playing_time.parquet  (599 Zeilen)
+[06/09/26 17:47:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [204/275] OK   GER-Bundesliga__2022-2023__misc.parquet  (515 Zeilen)
+[06/09/26 17:48:09] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [205/275] OK   GER-Bundesliga__2022-2023__keeper.parquet  (35 Zeilen)
+[06/09/26 17:48:25] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:48:51] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/20/2023-2               
+                             024/stats/2023-2024-Bundesliga-Stats               
+                             . Retrying in 0 seconds... (attempt                
+                             1 of 5).                                           
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [206/275] OK   GER-Bundesliga__2023-2024__standard.parquet  (507 Zeilen)
+[06/09/26 17:49:07] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [207/275] OK   GER-Bundesliga__2023-2024__shooting.parquet  (507 Zeilen)
+[06/09/26 17:49:24] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:49:50] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/20/2023-2               
+                             024/playingtime/2023-2024-Bundesliga               
+                             -Stats. Retrying in 0 seconds...                   
+                             (attempt 1 of 5).                                  
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [208/275] OK   GER-Bundesliga__2023-2024__playing_time.parquet  (583 Zeilen)
+[06/09/26 17:50:07] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [209/275] OK   GER-Bundesliga__2023-2024__misc.parquet  (507 Zeilen)
+[06/09/26 17:50:23] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [210/275] OK   GER-Bundesliga__2023-2024__keeper.parquet  (33 Zeilen)
+[06/09/26 17:50:39] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [211/275] OK   GER-Bundesliga__2024-2025__standard.parquet  (492 Zeilen)
+[06/09/26 17:50:55] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [212/275] OK   GER-Bundesliga__2024-2025__shooting.parquet  (492 Zeilen)
+[06/09/26 17:51:14] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [213/275] OK   GER-Bundesliga__2024-2025__playing_time.parquet  (579 Zeilen)
+[06/09/26 17:51:30] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [214/275] OK   GER-Bundesliga__2024-2025__misc.parquet  (492 Zeilen)
+[06/09/26 17:51:46] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [215/275] OK   GER-Bundesliga__2024-2025__keeper.parquet  (38 Zeilen)
+[06/09/26 17:52:03] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [216/275] OK   GER-Bundesliga__2025-2026__standard.parquet  (507 Zeilen)
+[06/09/26 17:52:19] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [217/275] OK   GER-Bundesliga__2025-2026__shooting.parquet  (507 Zeilen)
+[06/09/26 17:52:36] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [218/275] OK   GER-Bundesliga__2025-2026__playing_time.parquet  (595 Zeilen)
+[06/09/26 17:52:52] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [219/275] OK   GER-Bundesliga__2025-2026__misc.parquet  (507 Zeilen)
+[06/09/26 17:53:08] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 17:53:35] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/20/keeper               
+                             s/Bundesliga-Stats. Retrying in 0                  
+                             seconds... (attempt 1 of 5).                       
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [220/275] OK   GER-Bundesliga__2025-2026__keeper.parquet  (30 Zeilen)
+[06/09/26 17:53:51] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [221/275] OK   FRA-Ligue_1__2015-2016__standard.parquet  (588 Zeilen)
+[06/09/26 17:54:18] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [222/275] OK   FRA-Ligue_1__2015-2016__shooting.parquet  (588 Zeilen)
+[06/09/26 17:54:34] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [223/275] OK   FRA-Ligue_1__2015-2016__playing_time.parquet  (666 Zeilen)
+[06/09/26 17:54:50] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [224/275] OK   FRA-Ligue_1__2015-2016__misc.parquet  (588 Zeilen)
+[06/09/26 17:55:07] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [225/275] OK   FRA-Ligue_1__2015-2016__keeper.parquet  (48 Zeilen)
+[06/09/26 17:55:23] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [226/275] OK   FRA-Ligue_1__2016-2017__standard.parquet  (575 Zeilen)
+[06/09/26 17:55:39] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [227/275] OK   FRA-Ligue_1__2016-2017__shooting.parquet  (575 Zeilen)
+[06/09/26 17:55:56] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [228/275] OK   FRA-Ligue_1__2016-2017__playing_time.parquet  (653 Zeilen)
+[06/09/26 17:56:12] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [229/275] OK   FRA-Ligue_1__2016-2017__misc.parquet  (575 Zeilen)
+[06/09/26 17:56:28] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [230/275] OK   FRA-Ligue_1__2016-2017__keeper.parquet  (47 Zeilen)
+[06/09/26 17:56:45] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [231/275] OK   FRA-Ligue_1__2017-2018__standard.parquet  (553 Zeilen)
+[06/09/26 17:57:01] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [232/275] OK   FRA-Ligue_1__2017-2018__shooting.parquet  (553 Zeilen)
+[06/09/26 17:57:17] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [233/275] OK   FRA-Ligue_1__2017-2018__playing_time.parquet  (640 Zeilen)
+[06/09/26 17:57:34] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [234/275] OK   FRA-Ligue_1__2017-2018__misc.parquet  (553 Zeilen)
+[06/09/26 17:57:50] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [235/275] OK   FRA-Ligue_1__2017-2018__keeper.parquet  (43 Zeilen)
+[06/09/26 17:58:07] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [236/275] OK   FRA-Ligue_1__2018-2019__standard.parquet  (561 Zeilen)
+[06/09/26 17:58:24] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [237/275] OK   FRA-Ligue_1__2018-2019__shooting.parquet  (561 Zeilen)
+[06/09/26 17:58:40] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [238/275] OK   FRA-Ligue_1__2018-2019__playing_time.parquet  (654 Zeilen)
+[06/09/26 17:58:58] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [239/275] OK   FRA-Ligue_1__2018-2019__misc.parquet  (561 Zeilen)
+[06/09/26 17:59:17] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [240/275] OK   FRA-Ligue_1__2018-2019__keeper.parquet  (37 Zeilen)
+[06/09/26 17:59:44] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [241/275] OK   FRA-Ligue_1__2019-2020__standard.parquet  (542 Zeilen)
+[06/09/26 18:00:00] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [242/275] OK   FRA-Ligue_1__2019-2020__shooting.parquet  (542 Zeilen)
+[06/09/26 18:00:19] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [243/275] OK   FRA-Ligue_1__2019-2020__playing_time.parquet  (621 Zeilen)
+[06/09/26 18:00:37] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [244/275] OK   FRA-Ligue_1__2019-2020__misc.parquet  (542 Zeilen)
+[06/09/26 18:00:53] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [245/275] OK   FRA-Ligue_1__2019-2020__keeper.parquet  (40 Zeilen)
+[06/09/26 18:01:14] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [246/275] OK   FRA-Ligue_1__2020-2021__standard.parquet  (584 Zeilen)
+[06/09/26 18:01:30] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [247/275] OK   FRA-Ligue_1__2020-2021__shooting.parquet  (584 Zeilen)
+[06/09/26 18:01:49] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [248/275] OK   FRA-Ligue_1__2020-2021__playing_time.parquet  (695 Zeilen)
+[06/09/26 18:02:06] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [249/275] OK   FRA-Ligue_1__2020-2021__misc.parquet  (584 Zeilen)
+[06/09/26 18:02:22] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [250/275] OK   FRA-Ligue_1__2020-2021__keeper.parquet  (39 Zeilen)
+[06/09/26 18:02:38] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [251/275] OK   FRA-Ligue_1__2021-2022__standard.parquet  (604 Zeilen)
+[06/09/26 18:02:56] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [252/275] OK   FRA-Ligue_1__2021-2022__shooting.parquet  (604 Zeilen)
+[06/09/26 18:03:13] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [253/275] OK   FRA-Ligue_1__2021-2022__playing_time.parquet  (729 Zeilen)
+[06/09/26 18:03:29] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [254/275] OK   FRA-Ligue_1__2021-2022__misc.parquet  (604 Zeilen)
+[06/09/26 18:03:46] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [255/275] OK   FRA-Ligue_1__2021-2022__keeper.parquet  (41 Zeilen)
+[06/09/26 18:04:02] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [256/275] OK   FRA-Ligue_1__2022-2023__standard.parquet  (606 Zeilen)
+[06/09/26 18:04:18] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [257/275] OK   FRA-Ligue_1__2022-2023__shooting.parquet  (606 Zeilen)
+[06/09/26 18:04:36] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [258/275] OK   FRA-Ligue_1__2022-2023__playing_time.parquet  (716 Zeilen)
+[06/09/26 18:04:53] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [259/275] OK   FRA-Ligue_1__2022-2023__misc.parquet  (606 Zeilen)
+[06/09/26 18:05:09] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [260/275] OK   FRA-Ligue_1__2022-2023__keeper.parquet  (41 Zeilen)
+[06/09/26 18:05:25] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [261/275] OK   FRA-Ligue_1__2023-2024__standard.parquet  (540 Zeilen)
+[06/09/26 18:05:42] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+[06/09/26 18:06:08] ERROR    Error while scraping                 _common.py:623
+                             https://fbref.com/en/comps/13/2023-2               
+                             024/shooting/2023-2024-Ligue-1-Stats               
+                             . Retrying in 0 seconds... (attempt                
+                             1 of 5).                                           
+                             Traceback (most recent call last):                 
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/_common.py", line 607, in                      
+                             _download_and_save                                 
+                                 response =                                     
+                             self._validate_page(url).encode("utf               
+                             -8")                                               
+                                            ~~~~~~~~~~~~~~~~~~~^^               
+                             ^^^                                                
+                               File                                             
+                             "/Users/phillip/Downloads/wm6/.venv/               
+                             lib/python3.14/site-packages/soccerd               
+                             ata/fbref.py", line 1031, in                       
+                             _validate_page                                     
+                                 raise Exception(                               
+                                 ...<2 lines>...                                
+                                 )                                              
+                             Exception: Could not retrieve page                 
+                             content within timeout. Possible                   
+                             reasons: failed CAPTCHA, IP block or               
+                             network issues.                                    
+  [262/275] OK   FRA-Ligue_1__2023-2024__shooting.parquet  (540 Zeilen)
+[06/09/26 18:06:24] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [263/275] OK   FRA-Ligue_1__2023-2024__playing_time.parquet  (655 Zeilen)
+[06/09/26 18:06:41] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [264/275] OK   FRA-Ligue_1__2023-2024__misc.parquet  (540 Zeilen)
+[06/09/26 18:06:57] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [265/275] OK   FRA-Ligue_1__2023-2024__keeper.parquet  (33 Zeilen)
+[06/09/26 18:07:13] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [266/275] OK   FRA-Ligue_1__2024-2025__standard.parquet  (553 Zeilen)
+[06/09/26 18:07:30] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [267/275] OK   FRA-Ligue_1__2024-2025__shooting.parquet  (553 Zeilen)
+[06/09/26 18:07:46] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [268/275] OK   FRA-Ligue_1__2024-2025__playing_time.parquet  (666 Zeilen)
+[06/09/26 18:08:02] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [269/275] OK   FRA-Ligue_1__2024-2025__misc.parquet  (553 Zeilen)
+[06/09/26 18:08:18] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [270/275] OK   FRA-Ligue_1__2024-2025__keeper.parquet  (36 Zeilen)
+[06/09/26 18:08:35] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [271/275] OK   FRA-Ligue_1__2025-2026__standard.parquet  (561 Zeilen)
+[06/09/26 18:08:51] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [272/275] OK   FRA-Ligue_1__2025-2026__shooting.parquet  (561 Zeilen)
+[06/09/26 18:09:08] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [273/275] OK   FRA-Ligue_1__2025-2026__playing_time.parquet  (680 Zeilen)
+[06/09/26 18:09:24] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [274/275] OK   FRA-Ligue_1__2025-2026__misc.parquet  (561 Zeilen)
+[06/09/26 18:09:40] INFO     Saving cached data to                _common.py:250
+                             /Users/phillip/Downloads/wm6/data/ca               
+                             che/data/FBref                                     
+  [275/275] OK   FRA-Ligue_1__2025-2026__keeper.parquet  (39 Zeilen)
+  player_season_raw.parquet: 132,366 Zeilen aus 276 Dateien

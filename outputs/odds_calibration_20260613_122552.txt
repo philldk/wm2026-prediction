@@ -1,0 +1,23 @@
+=== Modell vs. Pinnacle-Schlussquote (Klub, Test 2022–2025) ===
+           n  RPS_model  RPS_book  LL_model  LL_book  Acc_model  Acc_book
+league                                                                   
+ENG      954     0.2208    0.1908    1.0311   0.9409     0.4969    0.5650
+ESP     1064     0.2012    0.1919    0.9908   0.9616     0.5329    0.5479
+FRA      818     0.2093    0.2016    1.0066   0.9799     0.5232    0.5403
+GER      788     0.2086    0.1963    1.0120   0.9747     0.5025    0.5355
+ITA      954     0.1964    0.1889    0.9947   0.9680     0.5094    0.5356
+GESAMT  4578     0.2070    0.1935    1.0065   0.9642     0.5135    0.5454
+
+  RPS-Abstand zum Buchmacher: +0.0135  (Modell schlechter)
+  → Buchmacher-RPS 0.1935 ist die praktische Untergrenze; unser Modell 0.2070.
+
+  Reliability unseres Modells (Heimsieg):
+    [0.0,0.1) n=  54  vorhergesagt=0.083  beobachtet=0.093
+    [0.1,0.2) n= 401  vorhergesagt=0.154  beobachtet=0.200
+    [0.2,0.3) n= 637  vorhergesagt=0.253  beobachtet=0.270
+    [0.3,0.4) n= 915  vorhergesagt=0.353  beobachtet=0.365
+    [0.4,0.5) n= 972  vorhergesagt=0.447  beobachtet=0.453
+    [0.5,0.6) n= 691  vorhergesagt=0.547  beobachtet=0.520
+    [0.6,0.7) n= 478  vorhergesagt=0.645  beobachtet=0.651
+    [0.7,0.8) n= 299  vorhergesagt=0.744  beobachtet=0.709
+    [0.8,0.9) n= 129  vorhergesagt=0.836  beobachtet=0.783

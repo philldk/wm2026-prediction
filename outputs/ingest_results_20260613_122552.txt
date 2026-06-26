@@ -1,0 +1,10 @@
+=== Ingest: Internationale Ergebnisse (martj42) ===
+  [download] https://raw.githubusercontent.com/martj42/international_results/master/results.csv  (Versuch 1)
+  [download] https://raw.githubusercontent.com/martj42/international_results/master/shootouts.csv  (Versuch 1)
+  [download] https://raw.githubusercontent.com/martj42/international_results/master/goalscorers.csv  (Versuch 1)
+  matches.parquet: 49,409 Spiele  (1872–2026)
+  goalscorers.parquet: 47,613 Tore von 15,339 Spielern
+  elo_history.parquet: 49,409 Einträge
+  elo_current.parquet: Top-5 -> Spain 2152, Argentina 2111, France 2061, England 2033, Portugal 2008
+Fertig.
+

@@ -1,0 +1,34 @@
+  Markt-Anker aktiv: 68 Spiele mit Quoten (w_Markt=0.85)
+Predictor: DC+ELO-Ensemble (289 Teams, w_DC=0.50, T=1.05, rho=-0.049)
+
+=== WM 2026 Turniersimulation (10,000 Durchläufe) ===
+
+  #  Team                     Grp  Quali     VF     HF    Fin   Titel
+---------------------------------------------------------------------
+  1  Spain                   76.9  99.4  63.3  46.0  31.6  20.87  ████████
+  2  Argentina               69.7  97.8  58.8  41.8  27.8  17.68  ███████
+  3  Brazil                  66.8  98.1  48.4  29.8  16.8   9.12  ███
+  4  France                  62.0  97.1  47.9  29.4  16.8   9.12  ███
+  5  England                 64.7  96.3  46.0  28.2  15.7   8.08  ███
+  6  Portugal                56.0  96.0  42.2  23.6  12.2   5.88  ██
+  7  Germany                 63.0  98.3  40.2  21.8  10.3   4.71  █
+  8  Colombia                36.7  91.7  33.5  17.5   8.8   4.31  █
+  9  Netherlands             51.2  91.1  34.2  17.7   8.6   3.64  █
+ 10  Belgium                 66.2  95.4  30.2  13.5   5.7   2.14  
+ 11  Morocco                 22.0  86.9  25.8  12.2   5.6   2.12  
+ 12  Ecuador                 22.8  89.8  23.7  10.2   4.0   1.52  
+ 13  Japan                   28.8  80.9  21.8   9.7   3.7   1.44  
+ 14  Mexico                  53.9  93.2  23.9   9.7   3.7   1.28  
+ 15  Switzerland             51.9  94.7  24.7  10.0   3.6   1.26  
+ 16  Uruguay                 20.3  89.1  22.0   9.7   3.7   1.23  
+ 17  Croatia                 26.0  85.9  22.1   9.5   4.0   1.22  
+ 18  Norway                  25.1  87.0  20.9   8.3   3.0   1.03  
+ 19  Turkey                  34.4  81.2  17.1   6.3   2.2   0.68  
+ 20  United States           41.2  85.0  15.8   5.2   1.6   0.45  
+ 21  Austria                 19.0  81.3  14.2   5.1   1.6   0.37  
+ 22  Iran                    12.4  66.9   9.9   3.4   1.1   0.33  
+ 23  Senegal                 12.1  72.3  12.1   4.4   1.5   0.33  
+ 24  Algeria                  9.8  68.3   9.9   2.9   0.8   0.24  
+
+Legende: Grp=Gruppensieg  Quali=Achtelfinale  VF=Viertelfinale  HF=Halbfinale  Fin=Finale  Titel=Weltmeister (alle in %)
+

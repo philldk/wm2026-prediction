@@ -1,0 +1,3 @@
+=== Ingest: WM-2026-Marktquoten (ESPN/DraftKings) ===
+  68 Spiele mit Quoten → /Users/phillip/Downloads/wm6/data/processed/wc2026_odds.parquet
+  Ø Overround: 1.043  | Anbieter: DraftKings

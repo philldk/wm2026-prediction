@@ -1,0 +1,209 @@
+WM 2026 — Spielprognose
+Gruppen: offizieller Draw (Quelle ESPN). Gastgeber USA/Mexico/Canada mit Heimvorteil.
+  Markt-Anker aktiv: 68 Spiele mit Quoten (w_Markt=0.85)
+Modell: DC+ELO-Ensemble (289 Teams, w_DC=0.50, T=1.05, rho=-0.049)
+
+=== Gruppe A ===
+  Mexico           1–1 Czech Republic    (xG 1.7–0.9 · Sieg   53% · X   26% · Sieg   21%)
+  Mexico           1–1 South Korea       (xG 1.5–0.9 · Sieg   49% · X   28% · Sieg   24%)
+  Mexico           2–0 South Africa      (xG 2.1–0.5 · Sieg   72% · X   19% · Sieg    9%)
+  Czech Republic   1–1 South Korea       (xG 1.1–1.4 · Sieg   30% · X   27% · Sieg   43%)
+  Czech Republic   1–0 South Africa      (xG 1.6–0.9 · Sieg   55% · X   26% · Sieg   20%)
+  South Korea      1–0 South Africa      (xG 1.7–0.8 · Sieg   59% · X   24% · Sieg   17%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. Mexico                                 6.0  +2.9   5.2
+  2. South Korea                            4.6  +0.7   4.1
+  3. Czech Republic                         3.9  -0.4   3.6
+  4. South Africa                           2.0  -3.2   2.1
+
+=== Gruppe B ===
+  Canada           1–0 Bosnia and Herzegovina  (xG 1.8–0.8 · Sieg   61% · X   23% · Sieg   16%)
+  Canada           1–1 Switzerland       (xG 1.1–1.4 · Sieg   28% · X   28% · Sieg   44%)
+  Canada           2–0 Qatar             (xG 2.2–0.6 · Sieg   73% · X   18% · Sieg    9%)
+  Bosnia and Herzegovina 0–1 Switzerland       (xG 0.8–1.8 · Sieg   16% · X   23% · Sieg   61%)
+  Bosnia and Herzegovina 1–0 Qatar             (xG 1.6–0.9 · Sieg   56% · X   25% · Sieg   18%)
+  Switzerland      2–0 Qatar             (xG 2.4–0.6 · Sieg   79% · X   14% · Sieg    7%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. Switzerland                            6.1  +3.1   5.6
+  2. Canada                                 5.6  +2.3   5.1
+  3. Bosnia and Herzegovina                 3.4  -1.4   3.1
+  4. Qatar                                  1.6  -4.1   2.1
+
+=== Gruppe C ===
+  Brazil           2–0 Scotland          (xG 2.0–0.8 · Sieg   65% · X   19% · Sieg   16%)
+  Brazil           2–0 Haiti             (xG 3.3–0.4 · Sieg   89% · X    8% · Sieg    4%)
+  Brazil           1–0 Morocco           (xG 1.5–0.9 · Sieg   55% · X   26% · Sieg   19%)
+  Scotland         2–0 Haiti             (xG 2.0–0.9 · Sieg   62% · X   22% · Sieg   16%)
+  Scotland         0–1 Morocco           (xG 0.9–1.4 · Sieg   23% · X   29% · Sieg   48%)
+  Haiti            0–3 Morocco           (xG 0.6–2.2 · Sieg   10% · X   19% · Sieg   71%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. Brazil                                 6.8  +4.7   6.8
+  2. Morocco                                4.9  +1.6   4.5
+  3. Scotland                               3.7  -0.6   3.6
+  4. Haiti                                  1.4  -5.6   1.9
+
+=== Gruppe D ===
+  United States    1–1 Paraguay          (xG 1.6–1.0 · Sieg   51% · X   26% · Sieg   23%)
+  United States    1–1 Turkey            (xG 1.5–1.3 · Sieg   39% · X   26% · Sieg   35%)
+  United States    1–0 Australia         (xG 1.7–0.9 · Sieg   59% · X   22% · Sieg   19%)
+  Paraguay         1–1 Turkey            (xG 1.0–1.5 · Sieg   23% · X   29% · Sieg   47%)
+  Paraguay         1–0 Australia         (xG 1.3–1.1 · Sieg   42% · X   29% · Sieg   28%)
+  Turkey           1–0 Australia         (xG 1.6–1.0 · Sieg   54% · X   25% · Sieg   21%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. United States                          5.2  +1.5   4.8
+  2. Turkey                                 4.9  +0.9   4.4
+  3. Paraguay                               3.5  -0.9   3.2
+  4. Australia                              2.8  -1.6   3.0
+
+=== Gruppe E ===
+  Ecuador          0–1 Germany           (xG 1.0–1.6 · Sieg   21% · X   25% · Sieg   53%)
+  Ecuador          0–0 Ivory Coast       (xG 1.2–0.9 · Sieg   41% · X   33% · Sieg   26%)
+  Ecuador          3–0 Curaçao           (xG 2.5–0.4 · Sieg   80% · X   13% · Sieg    7%)
+  Germany          1–0 Ivory Coast       (xG 1.9–0.9 · Sieg   61% · X   22% · Sieg   17%)
+  Germany          5–0 Curaçao           (xG 3.7–0.4 · Sieg   90% · X    6% · Sieg    3%)
+  Ivory Coast      2–0 Curaçao           (xG 2.3–0.6 · Sieg   78% · X   15% · Sieg    8%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. Germany                                6.7  +4.9   7.2
+  2. Ecuador                                5.0  +1.8   4.7
+  3. Ivory Coast                            4.3  +0.3   4.0
+  4. Curaçao                                0.9  -7.0   1.4
+
+=== Gruppe F ===
+  Netherlands      1–0 Sweden            (xG 1.8–0.9 · Sieg   59% · X   23% · Sieg   18%)
+  Netherlands      1–1 Japan             (xG 1.5–1.1 · Sieg   47% · X   27% · Sieg   26%)
+  Netherlands      1–0 Tunisia           (xG 1.9–0.7 · Sieg   64% · X   22% · Sieg   14%)
+  Sweden           1–1 Japan             (xG 1.0–1.5 · Sieg   26% · X   27% · Sieg   47%)
+  Sweden           1–0 Tunisia           (xG 1.5–1.0 · Sieg   49% · X   27% · Sieg   23%)
+  Japan            1–0 Tunisia           (xG 1.6–0.7 · Sieg   56% · X   26% · Sieg   18%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. Netherlands                            5.8  +2.5   5.3
+  2. Japan                                  4.7  +1.0   4.3
+  3. Sweden                                 3.6  -1.0   3.4
+  4. Tunisia                                2.4  -2.6   2.4
+
+=== Gruppe G ===
+  Belgium          1–0 Iran              (xG 1.8–0.9 · Sieg   65% · X   21% · Sieg   14%)
+  Belgium          1–0 Egypt             (xG 1.7–0.8 · Sieg   59% · X   24% · Sieg   17%)
+  Belgium          2–0 New Zealand       (xG 2.2–0.6 · Sieg   74% · X   16% · Sieg   10%)
+  Iran             0–1 Egypt             (xG 1.0–1.1 · Sieg   29% · X   31% · Sieg   40%)
+  Iran             1–0 New Zealand       (xG 1.5–0.8 · Sieg   53% · X   27% · Sieg   20%)
+  Egypt            1–0 New Zealand       (xG 1.5–0.8 · Sieg   54% · X   25% · Sieg   21%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. Belgium                                6.5  +3.4   5.8
+  2. Egypt                                  4.1  -0.1   3.5
+  3. Iran                                   3.7  -0.3   3.4
+  4. New Zealand                            2.2  -3.0   2.3
+
+=== Gruppe H ===
+  Spain            1–0 Uruguay           (xG 1.8–0.8 · Sieg   59% · X   24% · Sieg   17%)
+  Spain            2–0 Saudi Arabia      (xG 2.8–0.4 · Sieg   87% · X    9% · Sieg    4%)
+  Spain            4–0 Cape Verde        (xG 3.0–0.4 · Sieg   88% · X    8% · Sieg    4%)
+  Uruguay          1–0 Saudi Arabia      (xG 1.9–0.6 · Sieg   66% · X   22% · Sieg   12%)
+  Uruguay          1–0 Cape Verde        (xG 1.9–0.6 · Sieg   67% · X   21% · Sieg   12%)
+  Saudi Arabia     0–1 Cape Verde        (xG 1.2–1.3 · Sieg   34% · X   26% · Sieg   40%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. Spain                                  7.4  +6.1   7.6
+  2. Uruguay                                5.2  +1.5   4.6
+  3. Cape Verde                             2.2  -3.9   2.2
+  4. Saudi Arabia                           2.1  -3.7   2.2
+
+=== Gruppe I ===
+  Norway           1–1 France            (xG 1.0–1.6 · Sieg   22% · X   26% · Sieg   52%)
+  Norway           1–1 Senegal           (xG 1.4–1.1 · Sieg   44% · X   27% · Sieg   29%)
+  Norway           1–0 Iraq              (xG 2.2–0.7 · Sieg   77% · X   15% · Sieg    8%)
+  France           1–0 Senegal           (xG 1.8–0.7 · Sieg   64% · X   22% · Sieg   14%)
+  France           2–0 Iraq              (xG 2.6–0.5 · Sieg   84% · X   12% · Sieg    4%)
+  Senegal          1–0 Iraq              (xG 1.8–0.7 · Sieg   66% · X   21% · Sieg   13%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. France                                 6.6  +3.9   6.1
+  2. Norway                                 5.0  +1.2   4.6
+  3. Senegal                                4.0  -0.3   3.7
+  4. Iraq                                   1.2  -4.7   1.9
+
+=== Gruppe J ===
+  Argentina        1–0 Austria           (xG 1.8–0.7 · Sieg   59% · X   24% · Sieg   16%)
+  Argentina        1–0 Algeria           (xG 2.0–0.6 · Sieg   68% · X   21% · Sieg   11%)
+  Argentina        3–0 Jordan            (xG 2.6–0.4 · Sieg   81% · X   13% · Sieg    6%)
+  Austria          1–1 Algeria           (xG 1.4–1.1 · Sieg   44% · X   30% · Sieg   27%)
+  Austria          1–0 Jordan            (xG 2.0–0.8 · Sieg   70% · X   18% · Sieg   12%)
+  Algeria          1–0 Jordan            (xG 1.8–0.8 · Sieg   62% · X   23% · Sieg   16%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. Argentina                              6.8  +4.5   6.3
+  2. Austria                                4.6  +0.5   4.2
+  3. Algeria                                3.7  -0.6   3.6
+  4. Jordan                                 1.5  -4.4   2.1
+
+=== Gruppe K ===
+  Colombia         1–1 Portugal          (xG 1.1–1.4 · Sieg   28% · X   29% · Sieg   43%)
+  Colombia         1–0 Uzbekistan        (xG 1.9–0.7 · Sieg   68% · X   21% · Sieg   11%)
+  Colombia         1–0 DR Congo          (xG 1.9–0.6 · Sieg   66% · X   22% · Sieg   12%)
+  Portugal         1–0 Uzbekistan        (xG 2.3–0.7 · Sieg   76% · X   16% · Sieg    9%)
+  Portugal         2–0 DR Congo          (xG 2.2–0.6 · Sieg   74% · X   17% · Sieg    9%)
+  Uzbekistan       0–1 DR Congo          (xG 1.1–1.2 · Sieg   32% · X   29% · Sieg   39%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. Portugal                               6.4  +3.5   5.9
+  2. Colombia                               5.6  +2.2   4.9
+  3. DR Congo                               2.5  -2.8   2.3
+  4. Uzbekistan                             2.2  -2.9   2.5
+
+=== Gruppe L ===
+  England          1–0 Croatia           (xG 1.6–0.9 · Sieg   55% · X   25% · Sieg   20%)
+  England          2–0 Panama            (xG 2.3–0.6 · Sieg   74% · X   15% · Sieg   11%)
+  England          3–0 Ghana             (xG 2.3–0.4 · Sieg   74% · X   17% · Sieg    9%)
+  Croatia          1–0 Panama            (xG 1.8–0.8 · Sieg   61% · X   24% · Sieg   15%)
+  Croatia          2–0 Ghana             (xG 1.8–0.7 · Sieg   60% · X   24% · Sieg   16%)
+  Panama           0–1 Ghana             (xG 1.1–1.2 · Sieg   30% · X   28% · Sieg   42%)
+  — erwartete Tabelle —                    Pkt   TD    Tore
+  1. England                                6.6  +4.2   6.1
+  2. Croatia                                5.0  +1.5   4.5
+  3. Ghana                                  2.7  -2.9   2.4
+  4. Panama                                 2.3  -2.8   2.5
+
+============================================================
+K.-O.-RUNDE — vorhergesagtes Ergebnis je Spiel
+(Setzung nach erwarteter Gruppenphasen-Leistung; Modell-Bracket.)
+Beste 8 Gruppendritte: Algeria, Czech Republic, Iran, Ivory Coast, Paraguay, Scotland, Senegal, Sweden
+
+--- Sechzehntelfinale (Round of 32) ---
+  Spain                  2–0            Paraguay               →  Spain
+  Ecuador                1–1 i.E. (Ecuador) Croatia                →  Ecuador
+  Portugal               1–0            Ivory Coast            →  Portugal
+  Switzerland            1–0            Egypt                  →  Switzerland
+  Germany                1–0            Scotland               →  Germany
+  Colombia               1–1 i.E. (Colombia) Turkey                 →  Colombia
+  England                1–0            Algeria                →  England
+  United States          1–1 i.E. (Japan) Japan                  →  Japan
+  Argentina              2–0            Sweden                 →  Argentina
+  Uruguay                1–1 i.E. (Uruguay) Norway                 →  Uruguay
+  Belgium                1–1 i.E. (Belgium) Senegal                →  Belgium
+  Mexico                 1–1 i.E. (Mexico) South Korea            →  Mexico
+  Brazil                 1–0            Iran                   →  Brazil
+  Canada                 1–1 i.E. (Morocco) Morocco                →  Morocco
+  France                 2–0            Czech Republic         →  France
+  Netherlands            1–1 i.E. (Netherlands) Austria                →  Netherlands
+
+--- Achtelfinale ---
+  Spain                  1–0            Ecuador                →  Spain
+  Portugal               1–1 i.E. (Portugal) Switzerland            →  Portugal
+  Germany                1–1 i.E. (Colombia) Colombia               →  Colombia
+  England                1–0            Japan                  →  England
+  Argentina              1–0            Uruguay                →  Argentina
+  Belgium                1–1 i.E. (Mexico) Mexico                 →  Mexico
+  Brazil                 1–0            Morocco                →  Brazil
+  France                 1–1 i.E. (France) Netherlands            →  France
+
+--- Viertelfinale ---
+  Spain                  1–1 i.E. (Spain) Portugal               →  Spain
+  Colombia               1–1 i.E. (England) England                →  England
+  Argentina              1–0            Mexico                 →  Argentina
+  Brazil                 1–1 i.E. (France) France                 →  France
+
+--- Halbfinale ---
+  Spain                  1–1 i.E. (Spain) England                →  Spain
+  Argentina              1–1 i.E. (Argentina) France                 →  Argentina
+
+--- Finale ---
+  Spain                  1–1 i.E. (Spain) Argentina              →  Spain
+
+🏆  Vorhergesagter Weltmeister: Spain
+

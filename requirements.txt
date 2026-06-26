@@ -1,0 +1,21 @@
+# --- Daten-Pipeline (Phase 1) ---
+soccerdata>=1.8.0      # FBref, Club Elo, Sofascore, Understat, football-data.co.uk
+statsbombpy>=1.11.0    # StatsBomb Open Data (Event-Daten + xG für Turniere)
+pandas>=2.0.0
+pyarrow>=14.0.0        # Parquet-Speicherung
+requests>=2.31.0
+lxml>=5.0.0            # HTML-Parsing (FBref)
+html5lib>=1.1
+rapidfuzz>=3.6.0       # Fuzzy-Matching für player_id-Mapping
+Unidecode>=1.3.0       # Namens-Normalisierung (Akzente)
+
+# --- Modell (Phase 2+) ---
+torch>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# --- Auswertung / Visualisierung ---
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
